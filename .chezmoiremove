@@ -1,0 +1,3 @@
+# Ghostty helper, dropped in e73bd21 (switch to kitty). Its ssh() breaks
+# when default_alias.zsh aliases ssh to kitten ssh.
+.oh-my-zsh/custom/ghostty_ssh_env.zsh
