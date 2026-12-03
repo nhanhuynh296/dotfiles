@@ -15,6 +15,10 @@
   fi
 ` | trim -}}
 
+# Hardened hosts (cPanel, for example) mount /tmp with noexec, which stops
+# chezmoi from running its run_ scripts there. Use a folder in the home dir.
+scriptTempDir = {{ joinPath .chezmoi.homeDir ".cache/chezmoi/tmp" | quote }}
+
 [data]
     environment = {{ $environment | quote }}
     # uid is a string in chezmoi's template data, hence the quoted "0".
