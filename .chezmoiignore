@@ -1,5 +1,5 @@
 {{- if not (or (lookPath "claude") (stat (joinPath .chezmoi.homeDir ".claude")) (stat (joinPath .chezmoi.homeDir ".claude.json"))) }}
-.claude/CLAUDE.md
+.claude
 {{- end }}
 {{- if not (or (lookPath "kitty") (stat (joinPath .chezmoi.homeDir ".local/kitty.app"))) }}
 .config/kitty
