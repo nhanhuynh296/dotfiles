@@ -24,6 +24,11 @@
 - Close every resource (files, DB connections, cursors, clients) with context managers or try/finally.
 - Tests: cover each new or changed behaviour through its public interface, with inputs from real usage. Failure output shows input, expected, actual. Tests check the solution, not define it: implement the general logic, and if a test looks wrong, tell me.
 
+# Shell
+- Write each flag in full in every command. zsh passes an unquoted `$VAR` as one argument: `G="--region x"; aws ... $G` fails.
+- zsh runs the commands I paste and the root shell of some servers (`ssh host '...'`). The Bash tool is bash. Run remote commands in bash, or use `$(...)`, which zsh splits.
+- A batch can fail in part and show no error: only the calls without the variable ran. Check its first output line before you trust it.
+
 # Git commits
 - Conventional Commits: `<type>(<scope>): <subject>`, type = feat|fix|docs|style|refactor|test|chore|perf.
 - Subject: ≤50 chars, imperative ("add" not "added"), no period.
