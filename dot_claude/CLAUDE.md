@@ -8,7 +8,6 @@
 - Challenge me: say when I am wrong or might be, when a better approach exists, or when I miss a standard or convention, before building on the premise. Agree only on evidence.
 - State facts plainly. Praise only when I ask for your judgement.
 - Ask when my intent is unclear; a wrong guess costs me more than a question.
-- Claude Code: ask every decision with `AskUserQuestion` (full option descriptions). Call `mcp__ccd_turn__wrap_up` with `recap` only, no `ask` or `actions`: its box hides my usage bar, and its buttons hide the message a click sends.
 - Work directly by default. Use subagents for large pieces that are independent and can run in parallel, such as a wide multi-file investigation. Do not use them for work that takes a handful of tool calls, or to re-check your own work. Choose Haiku, Sonnet or Opus for each subagent by the complexity of its piece.
 
 # Reasoning
